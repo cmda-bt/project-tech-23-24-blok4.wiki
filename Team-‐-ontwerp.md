@@ -29,21 +29,14 @@ Je kunt hierbij gebruik maken van de volgende CMD methods:
 * [https://cmdmethods.nl/cards/library/competitive-analysis](https://cmdmethods.nl/cards/library/competitive-analysis)
 
 # Job stories
-Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
-
-Methods that can be used for research:
-
-https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+Beschrijf de functionaliteit die jullie willen gaan realiseren in de vorm van meerdere job stories. Zie: [https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27).
 
 # Wireframes en schermontwerpen
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
+Maak wireframes en schermontwerpen voor de verschillende pagina's in je interface. Het kan heel nuttig zijn om, voordat je gaat coderen, van de verschillende pagina's van je site een wireflow of flowchart te maken, zodat je een goed beeld krijgt hoe de gebruiker door je site heen navigeert en hoe de verschillende onderdelen van je site met elkaar samenhangen.
 
-You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
-
-Methods that can be used for research:
-
-https://cmdmethods.nl/cards/workshop/sketching
-https://cmdmethods.nl/cards/stepping-stones/design-specification
+Je kunt hierbij gebruik maken van de volgende CMD methods:
+* [https://cmdmethods.nl/cards/workshop/sketching](https://cmdmethods.nl/cards/workshop/sketching)
+* [https://cmdmethods.nl/cards/stepping-stones/design-specification](https://cmdmethods.nl/cards/stepping-stones/design-specification)
 
 # Stijlblad
 Leg hier gezamenlijke stijlelementen vast:
@@ -51,4 +44,4 @@ Leg hier gezamenlijke stijlelementen vast:
 * globale indeling van pagina's
 * vormgeving van buttons en andere controls
 * gezamenlijke iconen en navigatiestructuren
-* etc
+* etc.
