@@ -22,7 +22,10 @@ _Herhaal deze structuur voor elke projectweek_
 ### Welke feedbackvragen heb ik?
 ### Welke feedback heb ik ontvangen?
 
-## Week 3
+## Week 5
+## Week 6
+## Week 7
+## Week 8
 
 # Technisch onderzoek
 ## Naam onderwerp
