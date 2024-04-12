@@ -1,31 +1,31 @@
-# Beschrijving van drie ideeën
-Write about your ideas and concepts you have come up with for the matching application.
+# Beschrijving van mogelijke concepten
+Beschrijf (tenminste drie) verschillende ideëen en concepten voor een matching applicatie die jullie kunnen bouwen. 
 
-Did you look at other matching applications for ideas?
-What features do other matching applications have?
-Methods that can be used for research:
-
-https://cmdmethods.nl/cards/library/benchmark-creation
-https://cmdmethods.nl/cards/library/best-good-and-bad-practices
-https://cmdmethods.nl/cards/library/competitive-analysis
-https://cmdmethods.nl/cards/stepping-stones/concept
-https://cmdmethods.nl/cards/workshop/ideation
+Je kunt hierbij gebruik maken van de volgende CMD methods:
+* [https://cmdmethods.nl/cards/library/benchmark-creation](https://cmdmethods.nl/cards/library/benchmark-creation)
+* [https://cmdmethods.nl/cards/library/best-good-and-bad-practices](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
+* [https://cmdmethods.nl/cards/library/competitive-analysis](https://cmdmethods.nl/cards/library/competitive-analysis)
+* [https://cmdmethods.nl/cards/stepping-stones/concept](https://cmdmethods.nl/cards/stepping-stones/concept)
+* [https://cmdmethods.nl/cards/workshop/ideation](https://cmdmethods.nl/cards/workshop/ideation)
 
 # Onderbouwde keuze voor definitief concept
+Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
+
 # Beschrijving van en onderzoek naar de doelgroep
-Think about your target audience. It always helps to have one core audience you will be designing for. For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc.
+Beschrijf je doelgroep:
+* wat weten jullie over deze personen?
+* wat zijn hun wensen, doelen en uitdagingen?
+* is online meer informatie over onderzoek over deze doelgroep te vinden?
+* kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?
 
-What do you know about these people
-What are their wishes and challenges?
-Can you find more information about them online?
-Can you talk to a few members of your target audience to ask them what they think is important?
-Methods that can be used for research:
-
-https://cmdmethods.nl/cards/stepping-stones/empathy-map
-https://cmdmethods.nl/cards/field/interview
-https://cmdmethods.nl/cards/field/focus-group
+Je kunt hierbij gebruik maken van de volgende CMD methods:
+* https://cmdmethods.nl/cards/stepping-stones/empathy-map
+* https://cmdmethods.nl/cards/field/interview
+* https://cmdmethods.nl/cards/field/focus-group
 
 # Onderzoek naar vergelijkbare sites
+Did you look at other matching applications for ideas?
+What features do other matching applications have?
 
 # Job stories
 Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
@@ -45,3 +45,9 @@ https://cmdmethods.nl/cards/workshop/sketching
 https://cmdmethods.nl/cards/stepping-stones/design-specification
 
 # Stijlblad
+Leg hier gezamenlijke stijlelementen vast:
+* gebruikte kleuren en lettertypes
+* globale indeling van pagina's
+* vormgeving van buttons en andere controls
+* gezamenlijke iconen en navigatiestructuren
+* etc
