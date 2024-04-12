@@ -1,17 +1,14 @@
 # Beschrijving van mogelijke concepten
-Beschrijf (tenminste drie) verschillende ideëen en concepten voor een matching applicatie die jullie kunnen bouwen. 
+Beschrijf (tenminste drie) verschillende ideeën en concepten voor een matching applicatie die jullie kunnen bouwen. 
 
 Je kunt hierbij gebruik maken van de volgende CMD methods:
-* [https://cmdmethods.nl/cards/library/benchmark-creation](https://cmdmethods.nl/cards/library/benchmark-creation)
-* [https://cmdmethods.nl/cards/library/best-good-and-bad-practices](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
-* [https://cmdmethods.nl/cards/library/competitive-analysis](https://cmdmethods.nl/cards/library/competitive-analysis)
 * [https://cmdmethods.nl/cards/stepping-stones/concept](https://cmdmethods.nl/cards/stepping-stones/concept)
 * [https://cmdmethods.nl/cards/workshop/ideation](https://cmdmethods.nl/cards/workshop/ideation)
 
 # Onderbouwde keuze voor definitief concept
 Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
 
-# Beschrijving van en onderzoek naar de doelgroep
+# Beschrijving van de doelgroep
 Beschrijf je doelgroep:
 * wat weten jullie over deze personen?
 * wat zijn hun wensen, doelen en uitdagingen?
@@ -19,13 +16,17 @@ Beschrijf je doelgroep:
 * kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?
 
 Je kunt hierbij gebruik maken van de volgende CMD methods:
-* https://cmdmethods.nl/cards/stepping-stones/empathy-map
-* https://cmdmethods.nl/cards/field/interview
-* https://cmdmethods.nl/cards/field/focus-group
+* [https://cmdmethods.nl/cards/stepping-stones/empathy-map](https://cmdmethods.nl/cards/stepping-stones/empathy-map)
+* [https://cmdmethods.nl/cards/field/interview](https://cmdmethods.nl/cards/field/interview)
+* [https://cmdmethods.nl/cards/field/focus-group](https://cmdmethods.nl/cards/field/focus-group)
 
 # Onderzoek naar vergelijkbare sites
-Did you look at other matching applications for ideas?
-What features do other matching applications have?
+Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sites of wat lijkt daar juist te ontbreken? Wat kun je daaruit gebruiken om je eigen ontwerp te verbeteren?
+
+Je kunt hierbij gebruik maken van de volgende CMD methods:
+* [https://cmdmethods.nl/cards/library/benchmark-creation](https://cmdmethods.nl/cards/library/benchmark-creation)
+* [https://cmdmethods.nl/cards/library/best-good-and-bad-practices](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
+* [https://cmdmethods.nl/cards/library/competitive-analysis](https://cmdmethods.nl/cards/library/competitive-analysis)
 
 # Job stories
 Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
