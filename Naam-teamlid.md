@@ -1,3 +1,5 @@
+_Elk teamlid maakt een eigen persoonlijke pagina._
+
 # Verslag per week
 ## Week 1
 ### Wat heb ik deze week gedaan per competentie?
@@ -13,12 +15,14 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
 ## Week 2
-Herhaal deze structuur voor elke projectweek
+_Herhaal deze structuur voor elke projectweek_
 
 ### Wat heb ik deze week gedaan per competentie?
 ### Welke hulpvragen heb ik?
 ### Welke feedbackvragen heb ik?
 ### Welke feedback heb ik ontvangen?
+
+## Week 3
 
 # Technisch onderzoek
 ## Naam onderwerp
@@ -31,7 +35,7 @@ Beschrijf het volgende:
 
 ## Naam onderwerp
 ## Naam onderwerp
-Vul naar behoefte aan met meer onderwerpen
+_Vul naar behoefte aan met meer onderwerpen_
 
 # Evaluatie
 Beschrijf het volgende:
