@@ -1,1 +1,1 @@
-Beschrijving van de afgesproken code standards.
+Beschrijf de binnen het team afgesproken code standards.
